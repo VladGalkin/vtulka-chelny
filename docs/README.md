@@ -5,12 +5,12 @@
 | Папка | Назначение | Состояние |
 |---|---|---|
 | `01_Project` | [Vision](01_Project/Vision.md), терминология, журнал решений | Vision v0.2 утверждён владельцем проекта |
-| `02_Requirements` | Бизнес-требования, MVP, открытые вопросы | Черновики |
+| `02_Requirements` | [Функциональные требования](02_Requirements/FunctionalRequirements.md), [требования к качеству](02_Requirements/NonFunctionalRequirements.md), [сценарии](02_Requirements/UserStories.md), [границы MVP](02_Requirements/MVPScope.md) | VT-005–008 утверждены владельцем проекта. [Вопросы к компании](02_Requirements/OpenQuestions.md) остаются открытыми |
 | `03_Analysis` | [Аудит](03_Analysis/SiteAudit.md), [аудитория](03_Analysis/TargetAudience.md), [конкуренты и спрос](03_Analysis/CompetitorsAndSearchDemand.md) | Подготовлены материалы VT-002–004 |
-| `04_Architecture` | Выбор архитектуры, ADR, API | Позже |
+| `04_Architecture` | [Структура страниц и URL](04_Architecture/SiteStructure.md), [модель предметной области](04_Architecture/DomainModel.md) | VT-009 и VT-010 утверждены. Выбор стека и контракты API предстоят |
 | `05_Database` | ER-модель, структура данных | Позже |
-| `06_Design` | Прототипы, UI/UX | Позже |
-| `07_SEO` | Семантика, SEO, миграция URL | Позже |
+| `06_Design` | Прототипы, UX/UI | Следующий шаг по [дорожной карте](09_Roadmap/Roadmap.md) |
+| `07_SEO` | Семантика и миграция URL | [Правила индексации и карта миграции](04_Architecture/SiteStructure.md) утверждены в VT-009. Соответствие старых URL проверяется перед запуском |
 | `08_DevOps` | Окружения, CI/CD, эксплуатация | Позже |
 | `09_Roadmap` | Бэклог, этапы, Git-процесс | Черновики |
 
