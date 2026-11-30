@@ -36,4 +36,4 @@ Angular + SSR/SSG, TypeScript, NestJS, Prisma, PostgreSQL, Docker Compose, GitHu
 
 ## Текущий следующий шаг
 
-VT-009 — спроектировать структуру страниц и URL. Основание — [пользовательские сценарии](docs/02_Requirements/UserStories.md) и [утверждённые границы MVP](docs/02_Requirements/MVPScope.md). Канал передачи обращений предстоит согласовать с директором.
+Следующий шаг — UX/UI-прототип пути от поиска или группы каталога до карточки и запроса цены. Основа прототипа — [сценарии](docs/02_Requirements/UserStories.md), [структура страниц](docs/04_Architecture/SiteStructure.md) и [модель каталога](docs/04_Architecture/DomainModel.md). Получатель и канал обращения остаются [открытыми вопросами](docs/02_Requirements/OpenQuestions.md).
